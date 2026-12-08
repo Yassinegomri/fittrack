@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+
+@source '../views/**/*.blade.php';
+@source '../js/**/*.js';
+
+@theme {
+    --font-display: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-ink: #0a0c0b;
+    --color-ink-2: #171b19;
+    --color-mist: #f1f3f0;
+    --color-line: #e1e5e0;
+    --color-volt: #2fe36b;
+    --color-volt-dark: #13a64a;
+}
+
+[x-cloak] { display: none !important; }
+
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+}
+
+@layer components {
+    .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition duration-200 hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-volt; }
+    .btn-volt { @apply bg-volt text-ink hover:shadow-lg hover:shadow-volt/30; }
+    .btn-ghost { @apply border border-white/25 text-white hover:bg-white/10; }
+    .btn-dark { @apply bg-ink text-white hover:shadow-lg; }
+    .card { @apply rounded-2xl border border-line bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg; }
+}
+
+@layer components {
+    .input { @apply w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm outline-none transition focus:border-volt-dark focus:ring-2 focus:ring-volt/40; }
+    .label { @apply mb-1.5 block text-sm font-medium; }
+    .btn-danger { @apply bg-red-600 text-white hover:shadow-lg; }
+    .err { @apply mt-1 text-sm text-red-600; }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Portrait de coach par défaut">
+    <defs>
+        <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0f766e"/>
+            <stop offset="1" stop-color="#134e4a"/>
+        </linearGradient>
+    </defs>
+    <rect width="480" height="320" fill="url(#fond)"/>
+    <circle cx="240" cy="132" r="62" fill="#0d9488" opacity="0.55"/>
+    <path d="M116 320c12-66 62-100 124-100s112 34 124 100z" fill="#0d9488" opacity="0.45"/>
+    <text x="240" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#f0fdfa" text-anchor="middle">FT</text>
+</svg>
